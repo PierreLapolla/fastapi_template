@@ -1,20 +1,16 @@
+![Ruff](https://img.shields.io/badge/ruff-enabled-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 # Python App Template
 
-This project provide a template for Python projects, including a basic structure and configuration files to help you get started quickly.
-It aims to enforce best practices and provide a consistent development experience.
+This project provides a starter structure and tooling for Python apps, aiming for a consistent and modern dev experience.
 
 ## Installation
 
 ### Requirements
 
-- [UV](https://docs.astral.sh/uv/) package manager
+- [UV](https://docs.astral.sh/uv/) package manager, see [Installing uv](https://docs.astral.sh/uv/getting-started/installation/)
 
-### Clone the repository
-
-```bash
-  git clone https://github.com/PierreLapolla/python_template.git
-  cd python_template
-```
 
 ### Initialize your environment
 
@@ -27,7 +23,27 @@ It aims to enforce best practices and provide a consistent development experienc
 To run the project locally, run the following command:
 
 ```bash
-  uv run -m src.app
+  uv run fastapi dev
+```
+
+To run it in production mode:
+
+```bash
+  uv run fastapi run
+```
+
+## Docker
+
+Build the image:
+
+```bash
+  docker build -t fastapi .
+```
+
+Run the container:
+
+```bash
+  docker run --rm fastapi
 ```
 
 ## Tests, linting and formatting
