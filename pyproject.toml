@@ -23,10 +23,11 @@ requires-python = ">=3.10"
 dependencies = [
     "fastapi[standard]>=0.136.1",
     "pydantic>=2.13.4",
+    "pydantic-settings>=2.10.0",
 ]
 
 [project.urls]
-Repository = "https://github.com/PierreLapolla/python_template"
+Repository = "https://github.com/PierreLapolla/fastapi_template"
 
 [tool.fastapi]
 entrypoint = "app.main:app"
