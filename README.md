@@ -34,16 +34,10 @@ To run it in production mode:
 
 ## Docker
 
-Build the image:
+Build and run the container:
 
 ```bash
-  docker build -t fastapi .
-```
-
-Run the container:
-
-```bash
-  docker run --rm fastapi
+  docker build -t fastapi . && docker run --rm -p 8000:8000 fastapi
 ```
 
 ## Tests, linting and formatting

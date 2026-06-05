@@ -33,9 +33,7 @@ ENV PYTHONUNBUFFERED=1 \
 RUN useradd --create-home --uid 10001 --shell /usr/sbin/nologin appuser
 
 COPY --from=builder /opt/venv /opt/venv
-COPY pyproject.toml /app/pyproject.toml
 
 USER appuser
-WORKDIR /app
 
-ENTRYPOINT ["fastapi", "run"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
